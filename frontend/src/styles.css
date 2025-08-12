@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+*{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+.page{min-height:100vh;padding:24px;color:var(--text)}
+.center{display:flex;align-items:center;justify-content:center}
+.card{background:rgba(17,24,39,.7);backdrop-filter: blur(8px);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:24px;}
+.title{font-size:28px;font-weight:700;color:#fff}
+.subtitle{color:var(--muted)}
+.btn-primary{background:var(--primary);color:#fff;border:none;border-radius:10px;padding:10px 16px;cursor:pointer;transition:all .2s}
+.btn-primary:hover{filter:brightness(1.1)}
+.skeleton{background: linear-gradient(90deg,rgba(255,255,255,.06),rgba(255,255,255,.12),rgba(255,255,255,.06));background-size:200% 100%;animation:shimmer 1.2s infinite}
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
